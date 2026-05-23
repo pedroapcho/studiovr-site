@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://studiovr.pe/sitemap.xml
+
+# Block admin/api paths when you add them
+Disallow: /api/
+Disallow: /admin/
